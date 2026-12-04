@@ -1,0 +1,1323 @@
+{
+ "catalogo": {
+  "titulos": 31991,
+  "peliculas": 16000,
+  "series": 15991,
+  "series_duplicadas_eliminadas": 9,
+  "con_nota_10_votos": 20331,
+  "series_con_nota": 6148,
+  "peliculas_con_nota": 14183,
+  "sin_votos": 4560
+ },
+ "nota_por_anio": [
+  {
+   "release_year": 2010,
+   "is_movie": 0,
+   "median": 7.3,
+   "count": 302
+  },
+  {
+   "release_year": 2010,
+   "is_movie": 1,
+   "median": 6.2,
+   "count": 971
+  },
+  {
+   "release_year": 2011,
+   "is_movie": 0,
+   "median": 7.3,
+   "count": 302
+  },
+  {
+   "release_year": 2011,
+   "is_movie": 1,
+   "median": 6.227,
+   "count": 982
+  },
+  {
+   "release_year": 2012,
+   "is_movie": 0,
+   "median": 7.275,
+   "count": 316
+  },
+  {
+   "release_year": 2012,
+   "is_movie": 1,
+   "median": 6.2,
+   "count": 978
+  },
+  {
+   "release_year": 2013,
+   "is_movie": 0,
+   "median": 7.3,
+   "count": 338
+  },
+  {
+   "release_year": 2013,
+   "is_movie": 1,
+   "median": 6.274,
+   "count": 973
+  },
+  {
+   "release_year": 2014,
+   "is_movie": 0,
+   "median": 7.264,
+   "count": 369
+  },
+  {
+   "release_year": 2014,
+   "is_movie": 1,
+   "median": 6.3,
+   "count": 976
+  },
+  {
+   "release_year": 2015,
+   "is_movie": 0,
+   "median": 7.3,
+   "count": 378
+  },
+  {
+   "release_year": 2015,
+   "is_movie": 1,
+   "median": 6.3,
+   "count": 968
+  },
+  {
+   "release_year": 2016,
+   "is_movie": 0,
+   "median": 7.2,
+   "count": 397
+  },
+  {
+   "release_year": 2016,
+   "is_movie": 1,
+   "median": 6.3,
+   "count": 941
+  },
+  {
+   "release_year": 2017,
+   "is_movie": 0,
+   "median": 7.3,
+   "count": 416
+  },
+  {
+   "release_year": 2017,
+   "is_movie": 1,
+   "median": 6.4,
+   "count": 947
+  },
+  {
+   "release_year": 2018,
+   "is_movie": 0,
+   "median": 7.403,
+   "count": 429
+  },
+  {
+   "release_year": 2018,
+   "is_movie": 1,
+   "median": 6.457,
+   "count": 933
+  },
+  {
+   "release_year": 2019,
+   "is_movie": 0,
+   "median": 7.5,
+   "count": 455
+  },
+  {
+   "release_year": 2019,
+   "is_movie": 1,
+   "median": 6.6,
+   "count": 938
+  },
+  {
+   "release_year": 2020,
+   "is_movie": 0,
+   "median": 7.4935,
+   "count": 484
+  },
+  {
+   "release_year": 2020,
+   "is_movie": 1,
+   "median": 6.5,
+   "count": 887
+  },
+  {
+   "release_year": 2021,
+   "is_movie": 0,
+   "median": 7.486,
+   "count": 489
+  },
+  {
+   "release_year": 2021,
+   "is_movie": 1,
+   "median": 6.6,
+   "count": 923
+  },
+  {
+   "release_year": 2022,
+   "is_movie": 0,
+   "median": 7.4,
+   "count": 444
+  },
+  {
+   "release_year": 2022,
+   "is_movie": 1,
+   "median": 6.5,
+   "count": 945
+  },
+  {
+   "release_year": 2023,
+   "is_movie": 0,
+   "median": 7.513,
+   "count": 466
+  },
+  {
+   "release_year": 2023,
+   "is_movie": 1,
+   "median": 6.5,
+   "count": 912
+  },
+  {
+   "release_year": 2024,
+   "is_movie": 0,
+   "median": 7.493,
+   "count": 497
+  },
+  {
+   "release_year": 2024,
+   "is_movie": 1,
+   "median": 6.6,
+   "count": 823
+  },
+  {
+   "release_year": 2025,
+   "is_movie": 0,
+   "median": 7.547,
+   "count": 66
+  },
+  {
+   "release_year": 2025,
+   "is_movie": 1,
+   "median": 6.410500000000001,
+   "count": 86
+  }
+ ],
+ "nota_por_anio_calculo_antiguo": [
+  {
+   "release_year": 2010,
+   "is_movie": 0,
+   "vote_average": 4.673827
+  },
+  {
+   "release_year": 2010,
+   "is_movie": 1,
+   "vote_average": 6.117993
+  },
+  {
+   "release_year": 2011,
+   "is_movie": 0,
+   "vote_average": 4.810977
+  },
+  {
+   "release_year": 2011,
+   "is_movie": 1,
+   "vote_average": 6.146122
+  },
+  {
+   "release_year": 2012,
+   "is_movie": 0,
+   "vote_average": 5.045986
+  },
+  {
+   "release_year": 2012,
+   "is_movie": 1,
+   "vote_average": 6.104829
+  },
+  {
+   "release_year": 2013,
+   "is_movie": 0,
+   "vote_average": 5.036998
+  },
+  {
+   "release_year": 2013,
+   "is_movie": 1,
+   "vote_average": 6.188968
+  },
+  {
+   "release_year": 2014,
+   "is_movie": 0,
+   "vote_average": 5.452618999999999
+  },
+  {
+   "release_year": 2014,
+   "is_movie": 1,
+   "vote_average": 6.202974
+  },
+  {
+   "release_year": 2015,
+   "is_movie": 0,
+   "vote_average": 5.27065
+  },
+  {
+   "release_year": 2015,
+   "is_movie": 1,
+   "vote_average": 6.201891
+  },
+  {
+   "release_year": 2016,
+   "is_movie": 0,
+   "vote_average": 5.629791
+  },
+  {
+   "release_year": 2016,
+   "is_movie": 1,
+   "vote_average": 6.202514
+  },
+  {
+   "release_year": 2017,
+   "is_movie": 0,
+   "vote_average": 5.815072
+  },
+  {
+   "release_year": 2017,
+   "is_movie": 1,
+   "vote_average": 6.308578000000001
+  },
+  {
+   "release_year": 2018,
+   "is_movie": 0,
+   "vote_average": 5.863547
+  },
+  {
+   "release_year": 2018,
+   "is_movie": 1,
+   "vote_average": 6.301538
+  },
+  {
+   "release_year": 2019,
+   "is_movie": 0,
+   "vote_average": 6.016343
+  },
+  {
+   "release_year": 2019,
+   "is_movie": 1,
+   "vote_average": 6.341698
+  },
+  {
+   "release_year": 2020,
+   "is_movie": 0,
+   "vote_average": 5.831852
+  },
+  {
+   "release_year": 2020,
+   "is_movie": 1,
+   "vote_average": 6.234801
+  },
+  {
+   "release_year": 2021,
+   "is_movie": 0,
+   "vote_average": 5.8304160000000005
+  },
+  {
+   "release_year": 2021,
+   "is_movie": 1,
+   "vote_average": 6.332311
+  },
+  {
+   "release_year": 2022,
+   "is_movie": 0,
+   "vote_average": 5.907284
+  },
+  {
+   "release_year": 2022,
+   "is_movie": 1,
+   "vote_average": 6.337475
+  },
+  {
+   "release_year": 2023,
+   "is_movie": 0,
+   "vote_average": 6.309813
+  },
+  {
+   "release_year": 2023,
+   "is_movie": 1,
+   "vote_average": 6.337802
+  },
+  {
+   "release_year": 2024,
+   "is_movie": 0,
+   "vote_average": 6.481017
+  },
+  {
+   "release_year": 2024,
+   "is_movie": 1,
+   "vote_average": 6.233604000000001
+  },
+  {
+   "release_year": 2025,
+   "is_movie": 0,
+   "vote_average": 2.714955600403633
+  },
+  {
+   "release_year": 2025,
+   "is_movie": 1,
+   "vote_average": 1.7087919999999999
+  }
+ ],
+ "audiencia_genero": [
+  {
+   "formato": "Serie",
+   "genero": "Action & Adventure",
+   "n": 677,
+   "pop_mediana": 38.97,
+   "nota_mediana": 7.4,
+   "n_con_nota": 408
+  },
+  {
+   "formato": "Serie",
+   "genero": "Animation",
+   "n": 1994,
+   "pop_mediana": 35.262,
+   "nota_mediana": 7.6,
+   "n_con_nota": 1238
+  },
+  {
+   "formato": "Serie",
+   "genero": "Comedy",
+   "n": 2325,
+   "pop_mediana": 34.867,
+   "nota_mediana": 7.2,
+   "n_con_nota": 1057
+  },
+  {
+   "formato": "Serie",
+   "genero": "Crime",
+   "n": 648,
+   "pop_mediana": 37.5745,
+   "nota_mediana": 7.4,
+   "n_con_nota": 380
+  },
+  {
+   "formato": "Serie",
+   "genero": "Documentary",
+   "n": 708,
+   "pop_mediana": 28.8935,
+   "nota_mediana": 7.6,
+   "n_con_nota": 194
+  },
+  {
+   "formato": "Serie",
+   "genero": "Drama",
+   "n": 5032,
+   "pop_mediana": 35.736,
+   "nota_mediana": 7.4,
+   "n_con_nota": 1794
+  },
+  {
+   "formato": "Serie",
+   "genero": "Family",
+   "n": 420,
+   "pop_mediana": 47.8695,
+   "nota_mediana": 7.5,
+   "n_con_nota": 104
+  },
+  {
+   "formato": "Serie",
+   "genero": "Kids",
+   "n": 226,
+   "pop_mediana": 39.598,
+   "nota_mediana": 7.0845,
+   "n_con_nota": 56
+  },
+  {
+   "formato": "Serie",
+   "genero": "Mystery",
+   "n": 322,
+   "pop_mediana": 31.631999999999998,
+   "nota_mediana": 7.311,
+   "n_con_nota": 149
+  },
+  {
+   "formato": "Serie",
+   "genero": "News",
+   "n": 72,
+   "pop_mediana": 53.388999999999996,
+   "nota_mediana": 6.532,
+   "n_con_nota": 12
+  },
+  {
+   "formato": "Serie",
+   "genero": "Reality",
+   "n": 1349,
+   "pop_mediana": 41.058,
+   "nota_mediana": 6.9,
+   "n_con_nota": 316
+  },
+  {
+   "formato": "Serie",
+   "genero": "Sci-Fi & Fantasy",
+   "n": 373,
+   "pop_mediana": 42.207,
+   "nota_mediana": 7.4,
+   "n_con_nota": 264
+  },
+  {
+   "formato": "Serie",
+   "genero": "Soap",
+   "n": 339,
+   "pop_mediana": 84.644,
+   "nota_mediana": 7.4,
+   "n_con_nota": 91
+  },
+  {
+   "formato": "Serie",
+   "genero": "Talk",
+   "n": 450,
+   "pop_mediana": 47.557500000000005,
+   "nota_mediana": 6.738,
+   "n_con_nota": 43
+  },
+  {
+   "formato": "Serie",
+   "genero": "Unknown",
+   "n": 8,
+   "pop_mediana": 28.3745,
+   "nota_mediana": 7.3,
+   "n_con_nota": 4
+  },
+  {
+   "formato": "Serie",
+   "genero": "War & Politics",
+   "n": 64,
+   "pop_mediana": 36.8955,
+   "nota_mediana": 7.0,
+   "n_con_nota": 19
+  },
+  {
+   "formato": "Serie",
+   "genero": "Western",
+   "n": 12,
+   "pop_mediana": 30.769,
+   "nota_mediana": 7.419,
+   "n_con_nota": 11
+  },
+  {
+   "formato": "Película",
+   "genero": "Action",
+   "n": 1883,
+   "pop_mediana": 14.104,
+   "nota_mediana": 6.2655,
+   "n_con_nota": 1772
+  },
+  {
+   "formato": "Película",
+   "genero": "Adventure",
+   "n": 381,
+   "pop_mediana": 14.327,
+   "nota_mediana": 6.474,
+   "n_con_nota": 363
+  },
+  {
+   "formato": "Película",
+   "genero": "Animation",
+   "n": 1117,
+   "pop_mediana": 13.996,
+   "nota_mediana": 7.0,
+   "n_con_nota": 1051
+  },
+  {
+   "formato": "Película",
+   "genero": "Comedy",
+   "n": 2352,
+   "pop_mediana": 9.629999999999999,
+   "nota_mediana": 6.170999999999999,
+   "n_con_nota": 2192
+  },
+  {
+   "formato": "Película",
+   "genero": "Crime",
+   "n": 487,
+   "pop_mediana": 11.189,
+   "nota_mediana": 6.4,
+   "n_con_nota": 456
+  },
+  {
+   "formato": "Película",
+   "genero": "Documentary",
+   "n": 808,
+   "pop_mediana": 8.382000000000001,
+   "nota_mediana": 7.159,
+   "n_con_nota": 615
+  },
+  {
+   "formato": "Película",
+   "genero": "Drama",
+   "n": 3634,
+   "pop_mediana": 10.0105,
+   "nota_mediana": 6.6,
+   "n_con_nota": 3102
+  },
+  {
+   "formato": "Película",
+   "genero": "Family",
+   "n": 359,
+   "pop_mediana": 12.161,
+   "nota_mediana": 6.6,
+   "n_con_nota": 339
+  },
+  {
+   "formato": "Película",
+   "genero": "Fantasy",
+   "n": 247,
+   "pop_mediana": 14.705,
+   "nota_mediana": 6.231,
+   "n_con_nota": 233
+  },
+  {
+   "formato": "Película",
+   "genero": "History",
+   "n": 125,
+   "pop_mediana": 11.29,
+   "nota_mediana": 6.7,
+   "n_con_nota": 123
+  },
+  {
+   "formato": "Película",
+   "genero": "Horror",
+   "n": 1520,
+   "pop_mediana": 11.244,
+   "nota_mediana": 5.7,
+   "n_con_nota": 1373
+  },
+  {
+   "formato": "Película",
+   "genero": "Music",
+   "n": 163,
+   "pop_mediana": 9.225,
+   "nota_mediana": 7.1,
+   "n_con_nota": 142
+  },
+  {
+   "formato": "Película",
+   "genero": "Mystery",
+   "n": 191,
+   "pop_mediana": 10.843,
+   "nota_mediana": 6.3345,
+   "n_con_nota": 174
+  },
+  {
+   "formato": "Película",
+   "genero": "Romance",
+   "n": 914,
+   "pop_mediana": 11.2615,
+   "nota_mediana": 6.5,
+   "n_con_nota": 640
+  },
+  {
+   "formato": "Película",
+   "genero": "Science Fiction",
+   "n": 416,
+   "pop_mediana": 14.4485,
+   "nota_mediana": 6.1,
+   "n_con_nota": 394
+  },
+  {
+   "formato": "Película",
+   "genero": "TV Movie",
+   "n": 130,
+   "pop_mediana": 7.6285,
+   "nota_mediana": 6.265,
+   "n_con_nota": 121
+  },
+  {
+   "formato": "Película",
+   "genero": "Thriller",
+   "n": 961,
+   "pop_mediana": 11.402,
+   "nota_mediana": 6.064,
+   "n_con_nota": 888
+  },
+  {
+   "formato": "Película",
+   "genero": "War",
+   "n": 144,
+   "pop_mediana": 12.4635,
+   "nota_mediana": 6.7,
+   "n_con_nota": 141
+  },
+  {
+   "formato": "Película",
+   "genero": "Western",
+   "n": 61,
+   "pop_mediana": 11.578,
+   "nota_mediana": 6.0235,
+   "n_con_nota": 58
+  }
+ ],
+ "finanzas_total": {
+  "n": 3525,
+  "mediana": 1.6987456,
+  "p25": 0.5183982683982684,
+  "p75": 3.73738625,
+  "pierde_pct": 36.737588652482266,
+  "duplica_pct": 45.248226950354606,
+  "roi_promedio": 4.191175356330363,
+  "roi_max": 559.0856
+ },
+ "finanzas_genero": [
+  {
+   "n": 20,
+   "mediana": 3.2770365696465613,
+   "p25": 0.7070115,
+   "p75": 5.96223685,
+   "pierde_pct": 30.0,
+   "duplica_pct": 65.0,
+   "genero": "Documentary",
+   "pop_mediana": 8.474499999999999,
+   "cuadrante": "Licenciar o comprar"
+  },
+  {
+   "n": 294,
+   "mediana": 2.9174074074074072,
+   "p25": 0.81830842,
+   "p75": 7.851411175,
+   "pierde_pct": 29.931972789115648,
+   "duplica_pct": 57.14285714285714,
+   "genero": "Horror",
+   "pop_mediana": 22.614,
+   "cuadrante": "Priorizar"
+  },
+  {
+   "n": 189,
+   "mediana": 2.119877646153846,
+   "p25": 0.7222222222222222,
+   "p75": 4.741811846689895,
+   "pierde_pct": 29.629629629629626,
+   "duplica_pct": 52.910052910052904,
+   "genero": "Animation",
+   "pop_mediana": 28.792,
+   "cuadrante": "Priorizar"
+  },
+  {
+   "n": 72,
+   "mediana": 2.016404548333333,
+   "p25": 1.0784615384615386,
+   "p75": 3.279039613095238,
+   "pierde_pct": 22.22222222222222,
+   "duplica_pct": 51.388888888888886,
+   "genero": "Fantasy",
+   "pop_mediana": 33.736000000000004,
+   "cuadrante": "Priorizar"
+  },
+  {
+   "n": 76,
+   "mediana": 1.9786416274509804,
+   "p25": 1.02780987529274,
+   "p75": 3.1375334858796293,
+   "pierde_pct": 22.36842105263158,
+   "duplica_pct": 50.0,
+   "genero": "Family",
+   "pop_mediana": 21.149,
+   "cuadrante": "Priorizar"
+  },
+  {
+   "n": 156,
+   "mediana": 1.9357381400277283,
+   "p25": 0.8150353724999999,
+   "p75": 3.6971075551136363,
+   "pierde_pct": 28.205128205128204,
+   "duplica_pct": 48.07692307692308,
+   "genero": "Adventure",
+   "pop_mediana": 26.053,
+   "cuadrante": "Priorizar"
+  },
+  {
+   "n": 612,
+   "mediana": 1.929275975,
+   "p25": 0.6708872,
+   "p75": 3.5302353839375282,
+   "pierde_pct": 31.699346405228756,
+   "duplica_pct": 49.01960784313725,
+   "genero": "Action",
+   "pop_mediana": 26.622500000000002,
+   "cuadrante": "Priorizar"
+  },
+  {
+   "n": 585,
+   "mediana": 1.8683648,
+   "p25": 0.781500705882353,
+   "p75": 3.925,
+   "pierde_pct": 31.62393162393162,
+   "duplica_pct": 47.69230769230769,
+   "genero": "Comedy",
+   "pop_mediana": 14.014,
+   "cuadrante": "Licenciar o comprar"
+  },
+  {
+   "n": 106,
+   "mediana": 1.7173665109649123,
+   "p25": 0.46704552083333334,
+   "p75": 3.770314439070542,
+   "pierde_pct": 37.735849056603776,
+   "duplica_pct": 45.28301886792453,
+   "genero": "Romance",
+   "pop_mediana": 16.389000000000003,
+   "cuadrante": "Licenciar o comprar"
+  },
+  {
+   "n": 103,
+   "mediana": 1.5436538272727274,
+   "p25": 0.3824711,
+   "p75": 3.5113228002539913,
+   "pierde_pct": 37.86407766990291,
+   "duplica_pct": 43.689320388349515,
+   "genero": "Science Fiction",
+   "pop_mediana": 35.605,
+   "cuadrante": "Controlar presupuesto"
+  },
+  {
+   "n": 46,
+   "mediana": 1.3068952768431317,
+   "p25": 0.25757575757575757,
+   "p75": 3.0779849368042305,
+   "pierde_pct": 45.65217391304348,
+   "duplica_pct": 36.95652173913043,
+   "genero": "War",
+   "pop_mediana": 16.755000000000003,
+   "cuadrante": "Evitar"
+  },
+  {
+   "n": 817,
+   "mediana": 1.255727397260274,
+   "p25": 0.3428048,
+   "p75": 3.4844885714285714,
+   "pierde_pct": 44.92044063647491,
+   "duplica_pct": 38.555691554467565,
+   "genero": "Drama",
+   "pop_mediana": 14.232,
+   "cuadrante": "Evitar"
+  },
+  {
+   "n": 35,
+   "mediana": 1.196,
+   "p25": 0.24522384444444445,
+   "p75": 3.419526695155116,
+   "pierde_pct": 42.857142857142854,
+   "duplica_pct": 37.142857142857146,
+   "genero": "Music",
+   "pop_mediana": 11.63,
+   "cuadrante": "Evitar"
+  },
+  {
+   "n": 150,
+   "mediana": 1.1403044053846154,
+   "p25": 0.2581135275,
+   "p75": 2.8641067208333335,
+   "pierde_pct": 44.666666666666664,
+   "duplica_pct": 38.0,
+   "genero": "Crime",
+   "pop_mediana": 15.4635,
+   "cuadrante": "Evitar"
+  },
+  {
+   "n": 171,
+   "mediana": 0.996335125,
+   "p25": 0.27120415877721954,
+   "p75": 2.89887695,
+   "pierde_pct": 50.29239766081871,
+   "duplica_pct": 35.67251461988304,
+   "genero": "Thriller",
+   "pop_mediana": 17.197,
+   "cuadrante": "Evitar"
+  },
+  {
+   "n": 32,
+   "mediana": 0.9292845396427907,
+   "p25": 0.38292946875,
+   "p75": 2.9941383535135135,
+   "pierde_pct": 53.125,
+   "duplica_pct": 43.75,
+   "genero": "Mystery",
+   "pop_mediana": 18.192999999999998,
+   "cuadrante": "Controlar presupuesto"
+  },
+  {
+   "n": 48,
+   "mediana": 0.7969991874176547,
+   "p25": 0.30540577,
+   "p75": 2.163338440566038,
+   "pierde_pct": 54.166666666666664,
+   "duplica_pct": 27.083333333333332,
+   "genero": "History",
+   "pop_mediana": 16.648,
+   "cuadrante": "Evitar"
+  }
+ ],
+ "matriz_cortes": {
+  "roi_mediano": 1.6987456,
+  "pop_mediana": 18.082
+ },
+ "finanzas_pais": [
+  {
+   "n": 61,
+   "mediana": 3.8737426771653545,
+   "p25": 1.5763157894736841,
+   "p75": 6.584507042253521,
+   "pierde_pct": 21.311475409836063,
+   "duplica_pct": 70.49180327868852,
+   "pais": "South Korea",
+   "pop_mediana": 17.052
+  },
+  {
+   "n": 56,
+   "mediana": 3.217439104767677,
+   "p25": 1.3765973258890107,
+   "p75": 7.7428706499999995,
+   "pierde_pct": 23.214285714285715,
+   "duplica_pct": 71.42857142857143,
+   "pais": "Japan",
+   "pop_mediana": 25.889499999999998
+  },
+  {
+   "n": 197,
+   "mediana": 2.871794871794872,
+   "p25": 1.435360015963019,
+   "p75": 4.300814212454212,
+   "pierde_pct": 16.243654822335024,
+   "duplica_pct": 65.98984771573603,
+   "pais": "India",
+   "pop_mediana": 10.034
+  },
+  {
+   "n": 129,
+   "mediana": 2.278236105882353,
+   "p25": 0.8134349578947369,
+   "p75": 4.806,
+   "pierde_pct": 27.906976744186046,
+   "duplica_pct": 54.263565891472865,
+   "pais": "China",
+   "pop_mediana": 18.422
+  },
+  {
+   "n": 1614,
+   "mediana": 2.0385176866666663,
+   "p25": 0.7068338125,
+   "p75": 4.136130541666667,
+   "pierde_pct": 31.59851301115242,
+   "duplica_pct": 50.74349442379182,
+   "pais": "United States of America",
+   "pop_mediana": 22.570500000000003
+  },
+  {
+   "n": 24,
+   "mediana": 1.7507271623839047,
+   "p25": 0.8319262169117647,
+   "p75": 2.8000641840907434,
+   "pierde_pct": 29.166666666666668,
+   "duplica_pct": 41.66666666666667,
+   "pais": "Hong Kong",
+   "pop_mediana": 13.3585
+  },
+  {
+   "n": 257,
+   "mediana": 1.7157032307692308,
+   "p25": 0.5333333333333333,
+   "p75": 3.817223472,
+   "pierde_pct": 35.797665369649806,
+   "duplica_pct": 46.30350194552529,
+   "pais": "United Kingdom",
+   "pop_mediana": 19.744
+  },
+  {
+   "n": 55,
+   "mediana": 1.6884057971014492,
+   "p25": 0.4659933392857143,
+   "p75": 4.046044034891154,
+   "pierde_pct": 38.18181818181819,
+   "duplica_pct": 40.0,
+   "pais": "Russia",
+   "pop_mediana": 11.589
+  },
+  {
+   "n": 63,
+   "mediana": 1.4893627956989248,
+   "p25": 0.59506575,
+   "p75": 2.6665923391385338,
+   "pierde_pct": 42.857142857142854,
+   "duplica_pct": 33.33333333333333,
+   "pais": "Spain",
+   "pop_mediana": 13.056
+  },
+  {
+   "n": 24,
+   "mediana": 1.2809851332330826,
+   "p25": 0.5373195285714285,
+   "p75": 3.142537626865405,
+   "pierde_pct": 45.83333333333333,
+   "duplica_pct": 33.33333333333333,
+   "pais": "Brazil",
+   "pop_mediana": 11.177499999999998
+  },
+  {
+   "n": 194,
+   "mediana": 1.2446898083333333,
+   "p25": 0.2832877446969697,
+   "p75": 3.0515137666666665,
+   "pierde_pct": 45.36082474226804,
+   "duplica_pct": 36.08247422680412,
+   "pais": "Canada",
+   "pop_mediana": 20.9745
+  },
+  {
+   "n": 70,
+   "mediana": 1.0492512105042016,
+   "p25": 0.28975091954022986,
+   "p75": 3.070135118144599,
+   "pierde_pct": 48.57142857142857,
+   "duplica_pct": 35.714285714285715,
+   "pais": "Australia",
+   "pop_mediana": 20.3185
+  },
+  {
+   "n": 49,
+   "mediana": 1.003352,
+   "p25": 0.4123215142857143,
+   "p75": 2.232568148148148,
+   "pierde_pct": 48.97959183673469,
+   "duplica_pct": 34.69387755102041,
+   "pais": "Germany",
+   "pop_mediana": 17.197
+  },
+  {
+   "n": 255,
+   "mediana": 0.94882889,
+   "p25": 0.34787843816581754,
+   "p75": 2.306410256410256,
+   "pierde_pct": 51.37254901960784,
+   "duplica_pct": 26.666666666666668,
+   "pais": "France",
+   "pop_mediana": 13.144
+  },
+  {
+   "n": 51,
+   "mediana": 0.8285714285714286,
+   "p25": 0.25365001249999997,
+   "p75": 1.582,
+   "pierde_pct": 60.78431372549019,
+   "duplica_pct": 21.568627450980394,
+   "pais": "Italy",
+   "pop_mediana": 11.289
+  },
+  {
+   "n": 31,
+   "mediana": 0.661964125,
+   "p25": 0.20337221507352943,
+   "p75": 2.0642959770114944,
+   "pierde_pct": 58.06451612903226,
+   "duplica_pct": 25.806451612903224,
+   "pais": "Denmark",
+   "pop_mediana": 13.467
+  },
+  {
+   "n": 117,
+   "mediana": 0.5862068965517241,
+   "p25": 0.2210781176470588,
+   "p75": 1.2417860588235294,
+   "pierde_pct": 66.66666666666666,
+   "duplica_pct": 9.401709401709402,
+   "pais": "Belgium",
+   "pop_mediana": 12.905
+  }
+ ],
+ "finanzas_tramo": [
+  {
+   "n": 139,
+   "mediana": 2.1930222222222224,
+   "p25": 0.724315625,
+   "p75": 10.767935128205128,
+   "pierde_pct": 30.935251798561154,
+   "duplica_pct": 53.23741007194245,
+   "tramo": "Menos de USD 1M"
+  },
+  {
+   "n": 1122,
+   "mediana": 1.3127934912280703,
+   "p25": 0.3123788,
+   "p75": 4.212825753704649,
+   "pierde_pct": 43.93939393939394,
+   "duplica_pct": 41.35472370766489,
+   "tramo": "USD 1–10M"
+  },
+  {
+   "n": 1521,
+   "mediana": 1.426360962962963,
+   "p25": 0.4598290348852993,
+   "p75": 3.148706,
+   "pierde_pct": 41.288625904010516,
+   "duplica_pct": 40.23668639053255,
+   "tramo": "USD 10–50M"
+  },
+  {
+   "n": 743,
+   "mediana": 2.45934274,
+   "p25": 1.2738312916666668,
+   "p75": 4.004020378205128,
+   "pierde_pct": 17.631224764468374,
+   "duplica_pct": 59.89232839838493,
+   "tramo": "Más de USD 50M"
+  }
+ ],
+ "finanzas_genero_tramo": [
+  {
+   "n": 32,
+   "mediana": 2.340399166666667,
+   "p25": 0.856855629032258,
+   "p75": 12.86261107142857,
+   "pierde_pct": 37.5,
+   "duplica_pct": 56.25,
+   "genero": "Horror",
+   "tramo": "Menos de USD 1M"
+  },
+  {
+   "n": 146,
+   "mediana": 1.754133546875,
+   "p25": 0.44787640988372096,
+   "p75": 9.582266833333334,
+   "pierde_pct": 38.35616438356164,
+   "duplica_pct": 48.63013698630137,
+   "genero": "Horror",
+   "tramo": "USD 1–10M"
+  },
+  {
+   "n": 106,
+   "mediana": 3.408136092307692,
+   "p25": 1.3892439171428572,
+   "p75": 6.751132883333334,
+   "pierde_pct": 16.9811320754717,
+   "duplica_pct": 69.81132075471697,
+   "genero": "Horror",
+   "tramo": "USD 10–50M"
+  },
+  {
+   "n": 10,
+   "mediana": 2.122791765720081,
+   "p25": 1.2257129045454545,
+   "p75": 3.7072459429637528,
+   "pierde_pct": 20.0,
+   "duplica_pct": 50.0,
+   "genero": "Horror",
+   "tramo": "Más de USD 50M"
+  },
+  {
+   "n": 5,
+   "mediana": 1.290476,
+   "p25": 1.05867,
+   "p75": 1.3111111111111111,
+   "pierde_pct": 20.0,
+   "duplica_pct": 20.0,
+   "genero": "Animation",
+   "tramo": "Menos de USD 1M"
+  },
+  {
+   "n": 38,
+   "mediana": 1.2489678848940913,
+   "p25": 0.45602351315789474,
+   "p75": 3.7467105750000003,
+   "pierde_pct": 47.368421052631575,
+   "duplica_pct": 36.84210526315789,
+   "genero": "Animation",
+   "tramo": "USD 1–10M"
+  },
+  {
+   "n": 54,
+   "mediana": 1.3008930294117649,
+   "p25": 0.59096635,
+   "p75": 2.8811118636363635,
+   "pierde_pct": 46.2962962962963,
+   "duplica_pct": 38.88888888888889,
+   "genero": "Animation",
+   "tramo": "USD 10–50M"
+  },
+  {
+   "n": 92,
+   "mediana": 3.235405325641026,
+   "p25": 1.8005912713414634,
+   "p75": 5.19753102625,
+   "pierde_pct": 13.043478260869565,
+   "duplica_pct": 69.56521739130434,
+   "genero": "Animation",
+   "tramo": "Más de USD 50M"
+  },
+  {
+   "n": 15,
+   "mediana": 3.1670863636363635,
+   "p25": 0.49262075000000005,
+   "p75": 5.645721,
+   "pierde_pct": 40.0,
+   "duplica_pct": 60.0,
+   "genero": "Documentary",
+   "tramo": "USD 1–10M"
+  },
+  {
+   "n": 9,
+   "mediana": 1.0,
+   "p25": 0.040736529982024615,
+   "p75": 26.453333333333333,
+   "pierde_pct": 44.44444444444444,
+   "duplica_pct": 44.44444444444444,
+   "genero": "Action",
+   "tramo": "Menos de USD 1M"
+  },
+  {
+   "n": 106,
+   "mediana": 1.4296573333333333,
+   "p25": 0.32655382389162557,
+   "p75": 4.228068016784676,
+   "pierde_pct": 41.509433962264154,
+   "duplica_pct": 44.339622641509436,
+   "genero": "Action",
+   "tramo": "USD 1–10M"
+  },
+  {
+   "n": 271,
+   "mediana": 1.3204754571428572,
+   "p25": 0.3220914393939394,
+   "p75": 3.0284971166666668,
+   "pierde_pct": 42.435424354243544,
+   "duplica_pct": 38.74538745387454,
+   "genero": "Action",
+   "tramo": "USD 10–50M"
+  },
+  {
+   "n": 226,
+   "mediana": 2.4928126701754385,
+   "p25": 1.4381640037391303,
+   "p75": 3.7603862517973856,
+   "pierde_pct": 13.716814159292035,
+   "duplica_pct": 63.716814159292035,
+   "genero": "Action",
+   "tramo": "Más de USD 50M"
+  },
+  {
+   "n": 48,
+   "mediana": 3.1412855555555557,
+   "p25": 0.5382293952306423,
+   "p75": 11.32926125,
+   "pierde_pct": 31.25,
+   "duplica_pct": 58.333333333333336,
+   "genero": "Drama",
+   "tramo": "Menos de USD 1M"
+  },
+  {
+   "n": 313,
+   "mediana": 1.0408765714285715,
+   "p25": 0.2278665,
+   "p75": 3.566666666666667,
+   "pierde_pct": 48.56230031948881,
+   "duplica_pct": 37.06070287539936,
+   "genero": "Drama",
+   "tramo": "USD 1–10M"
+  },
+  {
+   "n": 399,
+   "mediana": 1.20728065,
+   "p25": 0.4304481363636363,
+   "p75": 2.8131779666666663,
+   "pierde_pct": 45.614035087719294,
+   "duplica_pct": 35.83959899749373,
+   "genero": "Drama",
+   "tramo": "USD 10–50M"
+  },
+  {
+   "n": 57,
+   "mediana": 1.9249717285714285,
+   "p25": 0.812353576923077,
+   "p75": 3.59538934,
+   "pierde_pct": 31.57894736842105,
+   "duplica_pct": 49.122807017543856,
+   "genero": "Drama",
+   "tramo": "Más de USD 50M"
+  },
+  {
+   "n": 6,
+   "mediana": 2.3688798306292913,
+   "p25": 1.5357685801775767,
+   "p75": 3.0558678571428572,
+   "pierde_pct": 0.0,
+   "duplica_pct": 50.0,
+   "genero": "Thriller",
+   "tramo": "Menos de USD 1M"
+  },
+  {
+   "n": 69,
+   "mediana": 0.8911414285714285,
+   "p25": 0.2864045,
+   "p75": 3.508251900595504,
+   "pierde_pct": 50.72463768115942,
+   "duplica_pct": 37.68115942028986,
+   "genero": "Thriller",
+   "tramo": "USD 1–10M"
+  },
+  {
+   "n": 83,
+   "mediana": 0.7,
+   "p25": 0.1832238760603834,
+   "p75": 2.11835655952381,
+   "pierde_pct": 57.831325301204814,
+   "duplica_pct": 28.915662650602407,
+   "genero": "Thriller",
+   "tramo": "USD 10–50M"
+  },
+  {
+   "n": 13,
+   "mediana": 2.584638111111111,
+   "p25": 1.03039258,
+   "p75": 4.689653186666667,
+   "pierde_pct": 23.076923076923077,
+   "duplica_pct": 61.53846153846154,
+   "genero": "Thriller",
+   "tramo": "Más de USD 50M"
+  },
+  {
+   "n": 25,
+   "mediana": 1.7235209731768575,
+   "p25": 0.754,
+   "p75": 6.21262,
+   "pierde_pct": 32.0,
+   "duplica_pct": 44.0,
+   "genero": "Comedy",
+   "tramo": "Menos de USD 1M"
+  },
+  {
+   "n": 210,
+   "mediana": 1.7510245869129437,
+   "p25": 0.5806904886363636,
+   "p75": 4.601683328062412,
+   "pierde_pct": 36.19047619047619,
+   "duplica_pct": 45.714285714285715,
+   "genero": "Comedy",
+   "tramo": "USD 1–10M"
+  },
+  {
+   "n": 279,
+   "mediana": 1.8597377428571429,
+   "p25": 0.7857503529411765,
+   "p75": 3.3588709677419355,
+   "pierde_pct": 31.54121863799283,
+   "duplica_pct": 46.59498207885305,
+   "genero": "Comedy",
+   "tramo": "USD 10–50M"
+  },
+  {
+   "n": 71,
+   "mediana": 2.5357142857142856,
+   "p25": 1.181553635,
+   "p75": 3.440288672727273,
+   "pierde_pct": 18.30985915492958,
+   "duplica_pct": 59.154929577464785,
+   "genero": "Comedy",
+   "tramo": "Más de USD 50M"
+  }
+ ]
+}
