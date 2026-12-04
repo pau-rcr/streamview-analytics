@@ -32,6 +32,9 @@ requirements.txt
 
 Doble clic en `dashboard/StreamView_Analytics_EFT.html`. Funciona en Chrome, Edge, Firefox o Safari, sin instalar nada y sin conexión a internet.
 
+El dashboard también es accesible desde cualquier parte con el siguiente link: 
+https://pau-rcr.github.io/streamview-analytics/
+
 Vistas: Resumen · Audiencia · Rentabilidad y riesgo · Matriz de decisión · Simulador · Recomendación. Los filtros de tipo, género, país y años recalculan todos los gráficos y la recomendación.
 
 ## Cómo reproducir todo
